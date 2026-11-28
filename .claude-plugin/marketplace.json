@@ -1,0 +1,14 @@
+{
+  "name": "odyssey-workflow",
+  "owner": {
+    "name": "ODYSSEY Media"
+  },
+  "plugins": [
+    {
+      "name": "ow",
+      "source": "./plugins/ow",
+      "description": "ODYSSEY Workflow commands for Claude Code",
+      "version": "1.0.0"
+    }
+  ]
+}
