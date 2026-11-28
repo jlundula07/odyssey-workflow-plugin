@@ -27,5 +27,6 @@ claude plugin update ow@odyssey-workflow
 | `/ow:create-creator <name> <folder>` | Creates a creator from files on your computer |
 | `/ow:send-ideas` | Sends the ideas from your chat to the Content Board |
 | `/ow:script <structure>` | Scripts an idea and saves it to its card |
+| `/ow:context <what to remember>` | Saves a rule for the creator; every chat in their folder follows it |
 | `/ow:save` | Saves chat work onto a creator as an Atlas tab |
 | `/ow:board <name>` | Quick Content Board status |
