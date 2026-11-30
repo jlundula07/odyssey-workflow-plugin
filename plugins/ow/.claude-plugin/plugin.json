@@ -1,6 +1,6 @@
 {
   "name": "ow",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "ODYSSEY Workflow commands: load and refresh creator context, create creators from files, send ideas to the Content Board, script, save and board status. Needs the ODYSSEY Workflow MCP connection (named ow).",
   "author": {
     "name": "ODYSSEY Media"

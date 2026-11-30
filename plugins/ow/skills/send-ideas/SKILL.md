@@ -25,6 +25,7 @@ Steps:
    - funnel: one of the board's funnel options
    - headline, tosHook (text-on-screen hook), notes, referenceLink, titleVariations (YouTube extra titles)
    - editor: a name from the board's editor list, only if the user assigned one
+   - scheduledDate: the posting day as YYYY-MM-DD (Instagram and YouTube boards), only if the user planned one. Send same-day ideas in posting order
    - script: if the idea has a script, send scriptParts [{label, text}] in order plus scriptStructure (structured, educational, storytelling, yap, or the saved structure's name); plain script text only if it has no parts
    - stage: idea, unless the user said otherwise
 4. Send ALL ideas in ONE content_board_add_ideas call.
