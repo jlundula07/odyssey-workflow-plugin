@@ -29,4 +29,5 @@ Steps:
    - stage: idea, unless the user said otherwise
 4. Send ALL ideas in ONE content_board_add_ideas call.
 5. Check the result: every card should be verified. If a card has didNotLand fields, fix them with content_board_update_card / content_board_write_script and check again.
+   If an idea comes with image files (e.g. a chart pair), attach them to its card: content_board_image_upload_link, upload each file with the curl command it gives, then content_board_add_images with { path, label, order } per image.
 6. Reply with a short receipt: how many cards landed on which board and stage, one line per card (title), and any notes about fields that couldn't map (e.g. an editor not on the board).
